@@ -15,7 +15,7 @@
     const percentage = scrollable > 0 ? (window.scrollY / scrollable) * 100 : 0;
     if (progress) progress.style.width = `${Math.min(100, Math.max(0, percentage))}%`;
     if (header) header.classList.toggle("scrolled", window.scrollY > 12);
-    if (scrollRobot && !reducedMotion) {
+    if (scrollRobot) {
       const progressRatio = Math.min(1, Math.max(0, percentage / 100));
       const maxX = Math.max(0, window.innerWidth - scrollRobot.offsetWidth - 24);
       const startY = parseFloat(window.getComputedStyle(scrollRobot).top) || 0;
